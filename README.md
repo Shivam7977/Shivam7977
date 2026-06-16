@@ -83,4 +83,3 @@ A transaction fraud detection pipeline trained on 6.3M+ records (PaySim-India da
   <a href="https://shivam-ai-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
-<p align="center"><i>Thanks for stopping by! ⭐ Feel free to explore my repos and reach out.</i></p>
