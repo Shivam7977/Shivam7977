@@ -12,7 +12,7 @@
 ### 🧑‍💻 About Me
 
 - 🎓 Final-year B.E CSE (AI/ML) student
-- 🚀 Currently building **SkillBridge** — an AI-powered career development platform (Flask + MongoDB + Mistral AI)
+-  Currently Building: Fund Flow Fraud Detection System
 - 🤖 Interested in applied ML, full-stack AI products, and turning models into real, usable tools
 - 📌 Open to internships and entry-level roles in AI/ML & full-stack development
 - ⚡ Fun fact: I like building things that actually solve a problem, not just tutorials-on-repeat projects
