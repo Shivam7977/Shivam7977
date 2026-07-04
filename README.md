@@ -80,6 +80,6 @@ A transaction fraud detection pipeline trained on 6.3M+ records (PaySim-India da
 
 <p align="left">
   <a href="https://www.linkedin.com/in/shivam-pandey-0336ba336/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://shivam-ai-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://shivam-pandey-ai.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
