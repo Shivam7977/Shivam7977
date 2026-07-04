@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-pandey-0336ba336/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" /></a>
-  <a href="https://shivam-ai-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-green?logo=vercel" /></a>
+  <a href="https://shivam-pandey-ai.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-green?logo=vercel" /></a>
   <a href="https://skillbridge-platform-bszo.onrender.com/"><img src="https://img.shields.io/badge/SkillBridge-Live%20Demo-purple" /></a>
 </p>
 
