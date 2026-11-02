@@ -28,7 +28,6 @@
 ## Currently
 
 - Strengthening project reliability through automated testing and model evaluation
-- Improving the mobile-first frontend of DocQuery
 - Deepening my knowledge of Deep Learning and ML systems
 
 ---
