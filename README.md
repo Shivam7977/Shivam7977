@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=220&section=header&text=Shivam%20Pandey&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Final-year%20B.E.%20CSE%20(AI%2FML)&descSize=20&descAlignY=62" width="100%" alt="Shivam Pandey"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=220&section=header&text=Shivam%20Pandey&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Final-year%20B.Tech.%20CSE%20(AI%2FML)&descSize=20&descAlignY=62" width="100%" alt="Shivam Pandey"/>
 
 <a href="https://github.com/Shivam7977">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=AI+%2F+ML+Engineer;Retrieval+pipelines+and+RAG+systems;Model+development+and+evaluation;Backend+APIs+and+full-stack+products" alt="Typing intro"/>
@@ -100,7 +100,7 @@ A full-stack career platform for students and self-taught developers. You enter 
 <img src="https://img.shields.io/badge/Groq-LLM-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/APScheduler-background_jobs-5A6B7D?style=flat-square" alt="APScheduler"/> <img src="https://img.shields.io/badge/Gunicorn-WSGI-499848?style=flat-square" alt="Gunicorn"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
 
 - **Roadmaps:** Personalized roadmaps built from your profile, resume, and projects, with learning resources and a project idea for every stage. Only an allow-list of fields reaches the LLM, and saved roadmaps are never sent.
-- **Career tools:** An AI chatbot, mock interviews that adapt to your scores, an 18-template resume builder with a print-ready PDF view, and a portfolio builder.
+- **Career tools:** An AI chatbot, mock interviews that adapt to your scores, an 19-template resume builder with a print-ready PDF view, and a portfolio builder.
 - **Projects and community:** Project version uploads, GitHub import, communities, and direct messages.
 - **Gamification:** XP, 5 levels, daily streaks, a weekly leaderboard, and admin-approved project versions, backed by an atomic XP ledger so an approval cannot pay twice.
 - **Quality:** CI that runs 34 Python tests and 33 browser-side validation checks on every push.
@@ -159,9 +159,6 @@ A full-stack career platform for students and self-taught developers. You enter 
 
 <img src="https://streak-stats.demolab.com/?user=Shivam7977&theme=dark&background=0D1117&hide_border=true&border_radius=12&ring=39D353&fire=39D353&currStreakNum=E6EDF3&sideNums=39D353&currStreakLabel=39D353&sideLabels=E6EDF3&dates=8B949E" alt="GitHub streak"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam7977&bg_color=0D1117&color=39D353&line=39D353&point=E6EDF3&area=true&area_color=39D353&hide_border=true&title_color=39D353" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
